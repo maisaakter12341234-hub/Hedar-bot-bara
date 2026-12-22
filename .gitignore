@@ -1,0 +1,5 @@
+node_modules/
+.session_secret
+.file-backups/
+.file-trash/
+.file-audit.log

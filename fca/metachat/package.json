@@ -1,0 +1,66 @@
+{
+  "name": "metachat",
+  "version": "1.8.4",
+  "description": "Unofficial Facebook Chat API for Node.js, e2ee support",
+  "main": "index.js",
+  "files": [
+    "plugins/",
+    "extra/",
+    "e2ee/",
+    "Language/",
+    "Test/",
+    "index.js",
+    "index.mjs",
+    "utils.js",
+    "checkUpdate.js",
+    "config.json"
+  ],
+  "scripts": {
+    "test": "node test-bot.js",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "facebook",
+    "chat",
+    "api",
+    "bot",
+    "messenger",
+    "unofficial",
+    "fca",
+    "fbchatapi",
+    "fbchat",
+    "messenger-api",
+    "facebook-messenger",
+    "nodejs",
+    "javascript",
+    "unofficial-facebook-chat-api",
+    "messengerwapper",
+    "e2ee",
+    "e2eefca",
+    "e2eesendmessage"
+  ],
+  "author": "rX \u3004",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/abdullahrx07/Maria-fca/pulls"
+  },
+  "homepage": "",
+  "dependencies": {
+    "axios": "^1.8.4",
+    "bluebird": "^3.7.2",
+    "chalk": "^4.1.2",
+    "cheerio": "^1.0.0-rc.10",
+    "duplexify": "^4.1.3",
+    "gradient-string": "^2.0.2",
+    "https-proxy-agent": "^7.0.6",
+    "koffi": "^3.0.2",
+    "mime": "^3.0.0",
+    "mqtt": "^5.10.1",
+    "npmlog": "^1.2.0",
+    "request": "^2.88.2",
+    "totp-generator": "^1.0.0",
+    "undici": "^8.4.0",
+    "ws": "^8.18.1",
+    "yumi-json-bigint": "^1.0.0"
+  }
+}

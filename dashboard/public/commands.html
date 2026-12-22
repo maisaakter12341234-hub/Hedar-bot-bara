@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Commands - ToshiroBot Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+      <div class="content">
+        <div class="page-header">
+          <div>
+            <h1>Commands &amp; Events</h1>
+            <div class="page-sub">Browse and edit bot command/event source files</div>
+          </div>
+        </div>
+
+        <div id="list-view">
+          <div class="toolbar">
+            <button class="filter-btn active" data-type="all" type="button">All</button>
+            <button class="filter-btn" data-type="command" type="button">Commands</button>
+            <button class="filter-btn" data-type="event" type="button">Events</button>
+            <input type="search" id="cmd-search" placeholder="Search by name..." />
+            <span class="muted" id="cmd-count"></span>
+          </div>
+          <div class="list" id="cmd-list">
+            <div class="empty-state">Loading...</div>
+          </div>
+        </div>
+
+        <div id="editor-view" style="display:none;">
+          <div class="file-editor-bar">
+            <div>
+              <a href="#" id="back-to-list" class="muted">← Back to list</a>
+              <h2 id="editor-filename" style="margin-top:6px;font-size:17px;"></h2>
+            </div>
+            <div style="display:flex;gap:10px;">
+              <button class="btn" id="editor-reload" type="button">Reload</button>
+              <button class="btn btn-primary" id="editor-save" type="button">Save</button>
+            </div>
+          </div>
+          <div id="editor-error" class="inline-error"></div>
+          <textarea id="editor-textarea" class="mono" style="min-height:60vh;width:100%;"></textarea>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="toast-stack"></div>
+  <script src="js/common.js"></script>
+  <script src="js/commands.js"></script>
+</body>
+</html>

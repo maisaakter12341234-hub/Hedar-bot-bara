@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard - ToshiroBot Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+      <div class="content">
+        <div class="page-header">
+          <div>
+            <h1>Dashboard</h1>
+            <div class="page-sub">Live overview and controls for your bot process</div>
+          </div>
+          <button class="btn" id="refresh-btn" type="button">⟳ Refresh</button>
+        </div>
+
+        <div class="grid grid-2" style="align-items:start;">
+          <div class="card">
+            <div class="card-title">Bot status</div>
+            <div style="margin-bottom:14px;">
+              <span class="status-pill off" id="status-pill"><span class="dot"></span><span id="status-text">Loading...</span></span>
+            </div>
+            <div class="card-row"><span class="k">Bot name</span><span class="v" id="s-botname">-</span></div>
+            <div class="card-row"><span class="k">Prefix</span><span class="v" id="s-prefix">-</span></div>
+            <div class="card-row"><span class="k">Node version</span><span class="v" id="s-node">-</span></div>
+            <div class="card-row"><span class="k">FCA version</span><span class="v" id="s-fca">-</span></div>
+            <div class="card-row"><span class="k">Uptime</span><span class="v" id="s-uptime">-</span></div>
+            <div class="card-row"><span class="k">Threads</span><span class="v" id="s-threads">-</span></div>
+            <div class="card-row"><span class="k">Users</span><span class="v" id="s-users">-</span></div>
+
+            <div style="display:flex;gap:10px;margin-top:18px;flex-wrap:wrap;">
+              <button class="btn btn-success" id="start-btn" type="button">▶ Start</button>
+              <button class="btn btn-danger" id="stop-btn" type="button">■ Stop</button>
+              <button class="btn btn-warn" id="restart-btn" type="button">⟲ Restart</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-title">Recent activity</div>
+            <div class="console" id="activity-console" style="height:320px;">
+              <div class="empty-state">Waiting for log lines...</div>
+            </div>
+            <div style="margin-top:12px;text-align:right;">
+              <a href="logs.html">View full logs →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="toast-stack"></div>
+  <script src="js/common.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

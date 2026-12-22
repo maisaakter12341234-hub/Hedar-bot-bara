@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Threads - ToshiroBot Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+      <div class="content">
+        <div class="page-header">
+          <div>
+            <h1>Threads</h1>
+            <div class="page-sub">All conversations the bot knows about</div>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <input type="search" id="thread-search" placeholder="Search by thread name..." />
+          <span class="muted" id="thread-count"></span>
+        </div>
+
+        <div class="list" id="thread-list">
+          <div class="empty-state">Loading threads...</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="toast-stack"></div>
+  <script src="js/common.js"></script>
+  <script src="js/threads.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Logs - ToshiroBot Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+      <div class="content">
+        <div class="page-header">
+          <div>
+            <h1>Logs</h1>
+            <div class="page-sub">Live stdout / stderr from the bot process</div>
+          </div>
+          <div style="display:flex;gap:10px;align-items:center;">
+            <label class="toggle">
+              <input type="checkbox" id="autoscroll-toggle" checked />
+              <span class="track"></span>
+              <span class="label">Auto-scroll</span>
+            </label>
+            <button class="btn btn-sm" id="clear-btn" type="button">Clear view</button>
+          </div>
+        </div>
+
+        <div class="console" id="log-console" style="height:72vh;"></div>
+      </div>
+    </div>
+  </div>
+  <div id="toast-stack"></div>
+  <script src="js/common.js"></script>
+  <script src="js/logs.js"></script>
+</body>
+</html>

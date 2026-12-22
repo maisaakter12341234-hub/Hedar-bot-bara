@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login - ToshiroBot Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="login-page">
+    <div class="login-card">
+      <span class="flake">❄️</span>
+      <h1 class="brand-name">ToshiroBot Dashboard</h1>
+      <p class="page-sub">Sign in with the dashboard password</p>
+      <div id="login-error" class="inline-error"></div>
+      <form id="login-form">
+        <div class="field" style="text-align:left;">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" autocomplete="current-password" required />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;" id="login-btn">Log in</button>
+      </form>
+      <p class="muted" style="margin-top:18px;">Toshiro Editz ❄️</p>
+    </div>
+  </div>
+  <div id="toast-stack"></div>
+  <script src="js/common.js"></script>
+  <script>
+    (async function () {
+      // If already authed, bounce straight to dashboard.
+      try {
+        var me = await ToshiroDash.apiFetch("/api/me");
+        ToshiroDash.showToast; // no-op reference to avoid unused warnings in some linters
+        if (me.botName) {
+          document.title = me.botName + " Dashboard - Login";
+          document.querySelectorAll(".brand-name").forEach(function (el) {
+            el.textContent = me.botName + " Dashboard";
+          });
+        }
+        if (me.authed) {
+          location.href = "index.html";
+          return;
+        }
+      } catch (e) { /* ignore, show login form */ }
+
+      var form = document.getElementById("login-form");
+      var errBox = document.getElementById("login-error");
+      var btn = document.getElementById("login-btn");
+
+      form.addEventListener("submit", async function (ev) {
+        ev.preventDefault();
+        errBox.classList.remove("show");
+        var password = document.getElementById("password").value;
+        btn.disabled = true;
+        btn.textContent = "Signing in...";
+        try {
+          await ToshiroDash.apiFetch("/api/login", {
+            method: "POST",
+            body: { password: password },
+          });
+          location.href = "index.html";
+        } catch (e) {
+          errBox.textContent = e.message || "Login failed.";
+          errBox.classList.add("show");
+          btn.disabled = false;
+          btn.textContent = "Log in";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

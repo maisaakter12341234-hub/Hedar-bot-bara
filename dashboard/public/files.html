@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Files - ToshiroBot Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+      <div class="content">
+        <div class="page-header">
+          <div>
+            <h1>File Manager</h1>
+            <div class="page-sub">Browse, edit and manage the bot's files</div>
+          </div>
+        </div>
+
+        <div id="disabled-notice" class="card" style="display:none;margin-bottom:18px;">
+          <div class="card-title">File manager disabled</div>
+          <p id="disabled-message" style="margin:0;"></p>
+        </div>
+
+        <div id="browser-view">
+          <div class="breadcrumb" id="breadcrumb"></div>
+
+          <div class="toolbar">
+            <button class="btn btn-sm" id="new-file-btn" type="button">+ New file</button>
+            <button class="btn btn-sm" id="new-folder-btn" type="button">+ New folder</button>
+            <button class="btn btn-sm" id="upload-btn" type="button">⇧ Upload</button>
+            <input type="file" id="upload-input" style="display:none;" />
+          </div>
+
+          <div class="list" id="file-list">
+            <div class="empty-state">Loading...</div>
+          </div>
+        </div>
+
+        <div id="editor-view" style="display:none;">
+          <div class="file-editor-bar">
+            <div>
+              <a href="#" id="back-to-browser" class="muted">← Back to files</a>
+              <h2 id="file-editor-name" style="margin-top:6px;font-size:17px;"></h2>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <a class="btn btn-sm" id="download-link" href="#" target="_blank">⇩ Download</a>
+              <button class="btn btn-sm" id="rename-btn" type="button">Rename</button>
+              <button class="btn btn-sm btn-danger" id="delete-btn" type="button">Delete</button>
+              <button class="btn btn-sm" id="reload-btn" type="button">Reload</button>
+              <button class="btn btn-sm btn-primary" id="save-btn" type="button">Save</button>
+            </div>
+          </div>
+          <div id="file-editor-error" class="inline-error"></div>
+          <div id="save-anyway-wrap" style="display:none;margin-bottom:12px;">
+            <button class="btn btn-sm btn-warn" id="save-anyway-btn" type="button">Save anyway (overwrite)</button>
+          </div>
+          <textarea id="file-editor-textarea" class="mono" style="min-height:60vh;width:100%;"></textarea>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="toast-stack"></div>
+  <script src="js/common.js"></script>
+  <script src="js/files.js"></script>
+</body>
+</html>

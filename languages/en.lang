@@ -1,0 +1,155 @@
+# index.js
+Goat.newVersionDetected=уσυ αяє υѕιηɢ νєяѕιση %1, тнє ℓαтєѕт νєяѕιση ιѕ %2. ρℓєαѕє υρԁαтє тσ υѕє тнє вσт вєттєя ву туριηɢ ιηтσ тнє ϲσηѕσℓє/ϲмԁ ϲσммαηԁ: %3
+Goat.autoRestart1=вσт ωιℓℓ αυтσ яєѕтαят ιη %1
+Goat.autoRestart2=вσт ωιℓℓ αυтσ яєѕтαят ву ϲяση ʝσв: %1
+Goat.googleApiTokenExpired=ɢσσɢℓє αρι яєƒяєѕн тσкєη нαѕ єχριяєԁ σя вєєη яєνσкєԁ, ρℓєαѕє ɢєт α ηєω тσкєη αт https://developers.google.com/oauthplayground/
+
+# bot/login/login.js
+login.currentlyLogged=ℓσɢιη ιη ρяσɢяєѕѕ
+login.notFoundDirAccount=ϲαηησт ƒιηԁ ƒιℓє %1
+login.loginToken=ℓσɢιη ωιтн αϲϲєѕѕ тσкєη
+login.loginCookieString=ℓσɢιη ωιтн ϲσσкιє ѕтяιηɢ
+login.loginCookieNetscape=ℓσɢιη ωιтн ϲσσкιє ηєтѕϲαρє
+login.loginCookieArray=ℓσɢιη ωιтн ϲσσкιє αяяαу
+login.loginPassword=ℓσɢιη ωιтн ємαιℓ & ραѕѕωσяԁ...
+login.accountError=ρℓєαѕє єηтєя тнє ƒυℓℓ ρєямιѕѕιση тσкєη ιη тнє ƒσям σƒ %1 σя ϲσσкιє ιη тнє ƒσям σƒ ѕтяιηɢ %2 σя ϲσσкιє ιη тнє ƒσям σƒ αяяαу:\n[\n  { name: %3, value: %4 },\n  { name: %5, value: %6 }\n]\n σя\n[\n  { key: %3, value: %4 },\n  { key: %5, value: %6 }\n]\nιηтσ тнє ƒιℓє %7
+login.cannotFindAccount=ϲαηησт ƒιηԁ ƒαϲєвσσк αϲϲσυηт, ϲнσσѕє σηє σƒ тнє ƒσℓℓσωιηɢ σρтισηѕ (єηтєя тнє ηυмвєя тσ ϲнσσѕє σя ρяєѕѕ ԁσωη αηԁ υρ тσ ϲнσσѕє αηԁ єηтєя тσ ϲσηƒιям):
+login.chooseAccount=ℓσɢιη ωιтн ємαιℓ αηԁ ραѕѕωσяԁ
+login.chooseToken=ℓσɢιη ωιтн тσкєη ƒυℓℓ ρєямιѕѕιση
+login.chooseCookieString=ℓσɢιη ωιтн ϲσσкιє ѕтяιηɢ
+login.chooseCookieArray=ℓσɢιη ωιтн ϲσσкιє αяяαу
+login.loginWith=уσυ ϲнσσѕє тσ %1
+login.inputEmail=> ρℓєαѕє єηтєя уσυя ємαιℓ (ιԁ) σя ρнσηє ηυмвєя ƒαϲєвσσк αϲϲσυηт:
+login.inputPassword=> ρℓєαѕє єηтєя уσυя ραѕѕωσяԁ:
+login.input2FA=> ρℓєαѕє єηтєя тнє 2ƒα ϲσԁє (ℓєανє вℓαηк ιƒ уσυ ԁση'т нανє 2ƒα єηαвℓєԁ):
+login.inputToken=> ρℓєαѕє єηтєя уσυя тσкєη ƒυℓℓ ρєямιѕѕιση (ѕтαят ωιт EAAAA):
+login.inputCookieString=> ρℓєαѕє єηтєя уσυя ϲσσкιє ѕтяιηɢ:
+login.inputCookieArray=> ρℓєαѕє єηтєя уσυя ϲσσкιє αяяαу:
+login.refreshCookie=яєƒяєѕнιηɢ ϲσσкιє...
+login.refreshCookieError=αη єяяσя σϲϲυяяєԁ ωнєη яєƒяєѕнιηɢ тнє ϲσσкιє
+login.refreshCookieSuccess=яєƒяєѕнєԁ ϲσσкιє ѕυϲϲєѕѕƒυℓℓу, яєѕтαят тнє вσт тσ υѕє тнє ηєω ϲσσкιє
+login.refreshCookieWarning=уσυ нανє єηαвℓєԁ тнє αυтσ яєƒяєѕн ϲσσкιє мσԁє, вυт уσυ нανє ησт ϲσηƒιɢυяєԁ ємαιℓ αηԁ ραѕѕωσяԁ ιη тнє ƒιℓє ϲσηƒιɢ.ʝѕση
+login.tokenError=тσкєη ιѕ ιηναℓιԁ σя єχριяєԁ. ρℓєαѕє єηтєя тнє ƒυℓℓ ρєямιѕѕιση тσкєη ιη тнє ƒσям σƒ %1 ιηтσ тнє ƒιℓє %2
+login.cookieError=ϲσσкιє ιѕ ιηναℓιԁ σя єχριяєԁ.
+login.loginPasswordError=єяяσя σϲϲυяяєԁ ωнєη ℓσɢɢιηɢ ιη ωιтн ємαιℓ & ραѕѕωσяԁ ιη ϲσηƒιɢ.ʝѕση
+login.loginSuccess=ѕυϲϲєѕѕƒυℓ ℓσɢιη
+login.loginError=αη єяяσя σϲϲυяяєԁ ωнιℓє ѕιɢηιηɢ ιη
+login.openDashboardSuccess=ѕυϲϲєѕѕƒυℓℓу σρєηєԁ вσт мαηαɢємєηт ραɢє
+login.openDashboardError=αη єяяσя σϲϲυяяєԁ ωнєη σρєηιηɢ тнє вσт мαηαɢємєηт ραɢє
+login.changeGbanData=ԁαтα нαѕ вєєη ϲнαηɢєԁ, ιт ιѕ ϲυяяєηтℓу ιмρσѕѕιвℓє тσ ℓαυηϲн α вσт
+login.errorNoti=αη єяяσя σϲϲυяяєԁ ωнєη яєтяιєνιηɢ тнє мєѕѕαɢє
+login.refreshFbstateSuccess=яєƒяєѕнєԁ %1 ƒιℓє
+login.refreshFbstateError=αη єяяσя σϲϲυяяєԁ ωнєη яєƒяєѕнιηɢ тнє %1 ƒιℓє
+login.youAreBanned=уσυ нανє вєєη вαηηєԁ ƒяσм тнє ɢσαт-вσт ρяσʝєϲт
+login.runBot=ℓαυηϲн вσт ѕυϲϲєѕѕƒυℓℓу, ѕтαят яєϲєινιηɢ мєѕѕαɢєѕ ƒяσм υѕєяѕ
+login.notLoggedIn=αη єяяσя σϲϲυяяєԁ, ρℓєαѕє ϲнєϲк уσυя ƒαϲєвσσк αϲϲσυηт αɢαιη
+login.callBackError=αη єяяσя σϲϲυяяєԁ ωнєη ϲαℓℓвαϲк ℓιѕтєηмզтт
+login.userBanned=уσυ'νє вєєη вαηηєԁ ƒяσм υѕιηɢ α вσт!!
+login.checkGbanError=αη єяяσя σϲϲυяяєԁ ωнιℓє ϲнєϲкιηɢ ɢвαη, тяу υρԁαтє ѕσυяϲє тσ ℓαтєѕт νєяѕιση (σρєη ϲмԁ αηԁ туρє: ησԁє υρԁαтє)
+login.gbanMessage=уσυ нανє вєєη вαηηєԁ ƒяσм тнє ɢσαт-вσт ρяσʝєϲт ση %1 ƒσя тнє яєαѕση: %2\n» тιмє: %3
+login.gbanMessageToDate=уσυ нανє вєєη вαηηєԁ ƒяσм тнє ɢσαт-вσт ρяσʝєϲт ση %1 ƒσя тнє яєαѕση: %2\n» тιмє: %3\n» тσ ԁαтє: %4
+login.gbanAdminMessage=υѕєя %1 нαѕ вєєη вαηηєԁ ƒяσм тнє ɢσαт-вσт ρяσʝєϲт ση %2 ƒσя тнє яєαѕση: %3
+login.openServerUptimeSuccess=🚀 σρєηєԁ υρтιмє ѕєяνєя: %1
+login.openServerUptimeError=αη єяяσя нαѕ σϲϲυяяєԁ, ϲαηησт σρєη ѕєяνєя υρтιмє
+login.restartListenMessage=ℓιѕтєηмզтт яєѕтαят єηαвℓєԁ єνєяу %1
+login.stopRestartListenMessage=ℓιѕтєηмզтт яєѕтαят ԁιѕαвℓєԁ
+login.restartListenMessageError=αη єяяσя σϲϲυяяєԁ ωнєη яєѕтαятιηɢ ℓιѕтєηмզтт
+login.restartListenMessage2=ѕυϲϲєѕѕƒυℓℓу яєѕтαятєԁ ℓιѕтєηмզтт
+login.refreshCookieAfter=яєƒяєѕнιηɢ ϲσσкιє αƒтєя %1
+login.listenMqttClose=ℓιѕтєηмզтт ϲℓσѕєԁ
+login.listenMqttCloseByUser=ℓιѕтєηмզтт ϲℓσѕєԁ ву υѕєя
+login.retryCheckLiveCookie=яєтяуιηɢ тσ ϲнєϲк ϲσσкιє... %1
+login.startBotSuccess=вσт нαѕ вєєη ѕтαятєԁ ѕυϲϲєѕѕƒυℓℓу, ѕтαят яєϲєινιηɢ мєѕѕαɢєѕ ƒяσм υѕєяѕ
+
+version.tooOldVersion=уσυ αяє υѕιηɢ α тσσ σℓԁ νєяѕιση σƒ ɢσαт-вσт, ρℓєαѕє υρԁαтє тσ тнє ℓαтєѕт νєяѕιση ву туριηɢ тнє ϲσммαηԁ: %1 ιηтσ тнє ϲмԁ/ϲσηѕσℓє/тєямιηαℓ/ѕнєℓℓ
+
+# bot/custom.js
+custom.refreshedFb_dtsg=яєƒяєѕнєԁ ƒв_ԁтѕɢ αηԁ ʝαzσєѕт ѕυϲϲєѕѕƒυℓℓу
+custom.refreshedFb_dtsgError=αη єяяσя σϲϲυяяєԁ ωнєη яєƒяєѕнιηɢ ƒв_ԁтѕɢ αηԁ ʝαzσєѕт
+
+# bot/login/loadData.js
+loadData.loadThreadDataSuccess=ℓσαԁєԁ %1 ɢяσυρ'ѕ ԁαтα ѕυϲϲєѕѕƒυℓℓу!
+loadData.loadUserDataSuccess=ℓσαԁєԁ %1 υѕєя'ѕ ԁαтα ѕυϲϲєѕѕƒυℓℓу!
+loadData.refreshingThreadData=υρԁαтιηɢ тнє ιηƒσямαтιση σƒ тнє ɢяσυρѕ...
+loadData.refreshThreadDataSuccess=υρԁαтєԁ ιηƒσямαтιση σƒ %1 ɢяσυρ!
+loadData.refreshThreadDataError=ѕσмєтнιηɢ ωєηт ωяσηɢ ωнєη υρԁαтιηɢ тнє ɢяσυρѕ ιηƒσямαтιση!
+
+# bot/login/loadScripts.js
+loadScripts.loadScriptsError=тнє %1 ƒιℓєѕ нανє αη єяяσя ԁυяιηɢ ℓσαԁιηɢ:
+loadScripts.loadScriptsNotMatchOrigin=тнє %1 ƒιℓєѕ ԁσ ησт мαтϲн тнє σяιɢιηαℓ ƒιℓєѕ ση тнє ɢιтнυв ρяσʝєϲт, мαкє ѕυяє тнαт тнєѕє ϲσммαηԁ ƒιℓєѕ αяє яєℓιαвℓє:
+loadScripts.NOT_FOUND=ησт ƒσυηԁ ιη тнє σяιɢιηαℓ ѕσυяϲє ϲσԁє:
+loadScripts.NOT_MATCH=ԁσєѕ ησт мαтϲн тнє σяιɢιηαℓ ѕσυяϲє ϲσԁє:
+
+# bot/login/socketIO.js
+socketIO.connected=ϲσηηєϲтєԁ тσ ѕσϲкєт.ισ ѕєяνєя
+socketIO.error=αη єяяσя σϲϲυяяєԁ ωнєη ϲσηηєϲтιηɢ тσ тнє ѕσϲкєт.ισ ѕєяνєя
+
+# bot/handler/handlerCheckData.js
+handlerCheckData.cantCreateThread=ɢяσυρѕ ωιтн ιԁ '%1' ϲαηησт вє ωяιттєη тσ тнє ԁαтαвαѕє!
+handlerCheckData.cantCreateUser=υѕєяѕ ωιтн ιԁ '%1' ϲαηησт вє ωяιттєη тσ тнє ԁαтαвαѕє!
+
+# bot/handler/handlerEvents.js
+handlerEvents.userBanned=уσυ αяє вαηηєԁ ƒяσм υѕιηɢ тнє вσт.\nяєαѕση: %1\nтιмє: %2\nυѕєя ιԁ: %3
+handlerEvents.threadBanned=тнιѕ ɢяσυρ ιѕ вαηηєԁ ƒяσм υѕιηɢ тнє вσт.\nяєαѕση: %1\nтιмє: %2\nтняєαԁ ιԁ: %3
+handlerEvents.onlyAdminBox=σηℓу ɢяσυρ αԁмιηѕ ϲαη υѕє тнє вσт нєяє.
+handlerEvents.onlyAdminBot=σηℓу вσт αԁмιηѕ ϲαη υѕє тнє вσт.
+handlerEvents.commandNotFound=υηкησωη ϲσммαηԁ "%1". туρє %2нєℓρ тσ ѕєє ϲσммαηԁѕ.
+handlerEvents.commandNotFound2=тнιѕ ϲσммαηԁ ԁσєѕη'т єχιѕт. туρє %1нєℓρ тσ ѕєє ϲσммαηԁѕ.
+handlerEvents.commandSyntaxError=ωяσηɢ ѕуηтαχ. туρє %1нєℓρ %2 ƒσя υѕαɢє.
+handlerEvents.onlyAdmin=σηℓу ɢяσυρ αԁмιηѕ ϲαη υѕє "%1".
+handlerEvents.onlyAdminToUseOnReply=σηℓу ɢяσυρ αԁмιηѕ ϲαη υѕє яєρℓу ƒσя "%1".
+handlerEvents.onlyAdminToUseOnReaction=σηℓу ɢяσυρ αԁмιηѕ ϲαη υѕє яєαϲтισηѕ ƒσя "%1".
+handlerEvents.onlyAdminBot2=σηℓу вσт αԁмιηѕ ϲαη υѕє "%1".
+handlerEvents.onlyAdminBot2ToUseOnReply=σηℓу вσт αԁмιηѕ ϲαη υѕє яєρℓу ƒσя "%1".
+handlerEvents.onlyAdminBot2ToUseOnReaction=σηℓу вσт αԁмιηѕ ϲαη υѕє яєαϲтισηѕ ƒσя "%1".
+handlerEvents.waitingForCommand=ρℓєαѕє ωαιт %1ѕ вєƒσяє υѕιηɢ тнιѕ ϲσммαηԁ αɢαιη.
+handlerEvents.errorOccurred=єяяσя ιη "%2".\n\n%3
+handlerEvents.errorOccurred2=єяяσя ιη σηϲнαт ƒσя "%2".\n\n%3
+handlerEvents.errorOccurred3=єяяσя ιη σηяєρℓу ƒσя "%2".\n\n%3
+handlerEvents.errorOccurred4=єяяσя ιη σηяєαϲтιση ƒσя "%2".\n\n%3
+handlerEvents.errorOccurred5=єяяσя ιη єνєηт "%2".\n\n%3
+handlerEvents.errorOccurred6=єяяσя ιη σηєνєηт ƒσя "%2".\n\n%3
+handlerEvents.errorOccurred7=єяяσя ιη σηαηуєνєηт ƒσя "%2".\n\n%3
+handlerEvents.cannotFindCommandName=ϲαη'т ƒιηԁ тнє ϲσммαηԁ ƒσя тнιѕ яєρℓу!
+handlerEvents.cannotFindCommand=ϲαη'т ƒιηԁ ϲσммαηԁ "%1" ƒσя тнιѕ яєρℓу!
+
+# bot/autoUptime.js
+autoUptime.autoUptimeTurnedOn=αυтσυρтιмє мσԁє тυяηєԁ ση
+
+# database/controller/index.js
+indexController.connectingMongoDB=ϲσηηєϲтιηɢ α мσηɢσԁв ԁαтαвαѕє
+indexController.connectMongoDBSuccess=ѕυϲϲєѕѕƒυℓℓу ϲσηηєϲтєԁ мσηɢσԁв ԁαтαвαѕє!
+indexController.connectMongoDBError=αη єяяσя σϲϲυяяєԁ ωнєη ϲσηηєϲтιηɢ тнє мσηɢσԁв ԁαтαвαѕє:
+indexController.connectingMySQL=ϲσηηєϲтιηɢ α ѕզℓιтє ԁαтαвαѕє
+indexController.connectMySQLSuccess=ѕυϲϲєѕѕƒυℓℓу ϲσηηєϲтєԁ ѕզℓιтє ԁαтαвαѕє!
+indexController.connectMySQLError=αη єяяσя σϲϲυяяєԁ ωнιℓє ϲσηηєϲтιηɢ тσ α ѕզℓιтє ԁαтαвαѕє:
+
+# updater.js
+updater.updateTooFast=ρℓєαѕє ωαιт αт ℓєαѕт 5 мιηυтєѕ αƒтєя тнє ℓαтєѕт ϲσммιт тσ υρԁαтє ωιтнσυт єяяσя, %1 мιηυтєѕ %2 ѕєϲσηԁѕ ℓєƒт
+updater.latestVersion=уσυ αяє υѕιηɢ тнє ℓαтєѕт νєяѕιση
+updater.cantFindVersion=уσυ αяє υѕιηɢ αη υηԁєƒιηєԁ νєяѕιση (%1), ρℓєαѕє ϲнєϲк уσυя ραϲкαɢє.ʝѕση ƒιℓє αɢαιη
+updater.newVersions=тнєяє αяє %1 ηєω νєяѕισηѕ тσ υρԁαтє, ѕтαятιηɢ тσ υρԁαтє...
+updater.updateSuccess=υρԁαтє ѕυϲϲєѕѕƒυℓℓу%1
+updater.configChanged=тнє %1 нαѕ вєєη ϲнαηɢєԁ, ρℓєαѕє ϲнєϲк уσυя ϲσηƒιɢ.ʝѕση ƒιℓє αɢαιη
+updater.installingPackages=ιηѕтαℓℓιηɢ ԁєρєηԁєηϲιєѕ ƒσя вσт...
+updater.installSuccess=ιηѕтαℓℓєԁ ԁєρєηԁєηϲιєѕ ѕυϲϲєѕѕƒυℓℓу, яєѕтαят тнє вσт тσ υѕє тнє ηєω νєяѕιση
+updater.backupSuccess=ѕυϲϲєѕѕƒυℓℓу вαϲкєԁ υρ ϲнαηɢєԁ ƒιℓєѕ, ѕєє ιη тнє %1 ƒσℓԁєя
+updater.restartToApply=. яєѕтαят тнє вσт тσ αρρℓу тнє ηєω νєяѕιση
+updater.skipFile=тнєяє ιѕ α ηєω νєяѕιση σƒ тнє %1 ƒιℓє, вυт уσυ нανє ѕкιρρєԁ тнιѕ ƒιℓє ԁυяιηɢ тнє υρԁαтє ρяσϲєѕѕ ωιтн тнє ϲσммєηт %2 ιη тнιѕ ƒιℓє
+
+# dashboard/routes/verifyfbid.js
+verifyfbid.sendCode=уσυя νєяιƒιϲαтιση ϲσԁє ιѕ:\n%1\nтнє νєяιƒιϲαтιση ϲσԁє ιѕ ναℓιԁ ƒσя %2 мιηυтєѕ
+
+# utils.js
+utils.errorOccurred=❌ αη єяяσя σϲϲυяяєԁ:\n\n%1
+
+# for command
+command.restartedBot=вσт нαѕ вєєη яєѕтαятєԁ
+
+# dashboard/app.js
+app.googleApiRefreshTokenExpired=ɢσσɢℓє αρι яєƒяєѕн тσкєη нαѕ єχριяєԁ σя вєєη яєνσкєԁ, ρℓєαѕє ɢєт α ηєω тσкєη αт https://developers.google.com/oauthplayground/
+app.tooManyRequests=тσσ мαηу яєզυєѕтѕ ιη тнє ℓαѕт мιηυтє. ρℓєαѕє тяу αɢαιη ℓαтєя.
+app.notPermissionChangeFbstate=уσυ ԁσ ησт нανє ρєямιѕѕιση тσ ϲнαηɢє ƒвѕтαтє!
+app.notFoundFbstate=ρℓєαѕє єηтєя ƒвѕтαтє!
+app.changedFbstateSuccess=ѕυϲϲєѕѕƒυℓℓу ϲнαηɢєԁ ƒвѕтαтє!
+app.serverError=ѕєяνєя αη єяяσя, ρℓєαѕє тяу αɢαιη ℓαтєя!

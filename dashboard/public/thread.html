@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thread - ToshiroBot Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+      <div class="content">
+        <div class="page-header">
+          <div>
+            <a href="threads.html" class="muted">← Back to threads</a>
+            <h1 id="thread-title" style="margin-top:6px;">Thread</h1>
+            <div class="page-sub" id="thread-sub"></div>
+          </div>
+        </div>
+
+        <div class="tabs">
+          <button class="tab-btn active" data-tab="welcome" type="button">Welcome</button>
+          <button class="tab-btn" data-tab="leave" type="button">Leave</button>
+          <button class="tab-btn" data-tab="rankup" type="button">Rankup</button>
+        </div>
+
+        <!-- Welcome tab -->
+        <div class="tab-panel active" id="panel-welcome">
+          <div class="grid grid-2" style="align-items:start;">
+            <div class="card">
+              <div class="card-title">Welcome message</div>
+              <label class="toggle" style="margin-bottom:14px;">
+                <input type="checkbox" id="welcome-enable" />
+                <span class="track"></span>
+                <span class="label">Send a welcome message when someone joins</span>
+              </label>
+              <div class="field">
+                <label for="welcome-text">Message template</label>
+                <textarea id="welcome-text" placeholder=""></textarea>
+              </div>
+              <div style="margin-bottom:16px;">
+                <span class="muted">Variables:</span>
+                <span class="chip" data-insert="{userName}">{userName}</span>
+                <span class="chip" data-insert="{threadName}">{threadName}</span>
+                <span class="chip" data-insert="{memberCount}">{memberCount}</span>
+              </div>
+              <button class="btn btn-primary" id="welcome-save" type="button">Save welcome message</button>
+            </div>
+            <div class="card">
+              <div class="card-title">Live preview</div>
+              <div class="preview-wrap"><div class="bubble" id="welcome-preview">Type a message to preview it here.</div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Leave tab -->
+        <div class="tab-panel" id="panel-leave">
+          <div class="grid grid-2" style="align-items:start;">
+            <div class="card">
+              <div class="card-title">Leave message</div>
+              <label class="toggle" style="margin-bottom:14px;">
+                <input type="checkbox" id="leave-enable" />
+                <span class="track"></span>
+                <span class="label">Send a message when someone leaves</span>
+              </label>
+              <div class="field">
+                <label for="leave-text">Message template</label>
+                <textarea id="leave-text" placeholder=""></textarea>
+              </div>
+              <div style="margin-bottom:16px;">
+                <span class="muted">Variables:</span>
+                <span class="chip" data-insert="{userName}">{userName}</span>
+                <span class="chip" data-insert="{threadName}">{threadName}</span>
+                <span class="chip" data-insert="{memberCount}">{memberCount}</span>
+                <span class="chip" data-insert="{type}">{type}</span>
+                <span class="chip" data-insert="{time}">{time}</span>
+                <span class="chip" data-insert="{session}">{session}</span>
+              </div>
+              <button class="btn btn-primary" id="leave-save" type="button">Save leave message</button>
+            </div>
+            <div class="card">
+              <div class="card-title">Live preview</div>
+              <div class="preview-wrap"><div class="bubble" id="leave-preview">Type a message to preview it here.</div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rankup tab -->
+        <div class="tab-panel" id="panel-rankup">
+          <div class="grid grid-2" style="align-items:start;margin-bottom:18px;">
+            <div class="card">
+              <div class="card-title">Rankup / Level-up message</div>
+              <div class="field">
+                <label for="rankup-text">Message template</label>
+                <textarea id="rankup-text" placeholder=""></textarea>
+              </div>
+              <div style="margin-bottom:16px;">
+                <span class="muted">Variables:</span>
+                <span class="chip" data-insert="{userName}">{userName}</span>
+                <span class="chip" data-insert="{userNameTag}">{userNameTag}</span>
+                <span class="chip" data-insert="{oldRank}">{oldRank}</span>
+                <span class="chip" data-insert="{currentRank}">{currentRank}</span>
+              </div>
+              <button class="btn btn-primary" id="rankup-save" type="button">Save rankup message</button>
+            </div>
+            <div class="card">
+              <div class="card-title">Live preview</div>
+              <div class="preview-wrap"><div class="bubble" id="rankup-preview">Type a message to preview it here.</div></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-title">Leaderboard</div>
+            <div class="page-sub" style="margin-bottom:12px;">This leaderboard is global across the whole bot, not specific to this thread.</div>
+            <div class="list" id="leaderboard-list">
+              <div class="empty-state">Loading leaderboard...</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="toast-stack"></div>
+  <script src="js/common.js"></script>
+  <script src="js/thread.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "language": "en",
+  "e2ee": {
+    "enable": false,
+    "memoryOnly": true,
+    "autoReconnect": true,
+    "logLevel": "none",
+    "devicePath": null
+  },
+  "enableTypingIndicator": false,
+  "typingDuration": 0,
+  "listenEvents": true,
+  "autoMarkRead": true,
+  "autoMarkDelivery": true,
+  "selfListen": false,
+  "online": true,
+  "logLevel": "silent"
+}
