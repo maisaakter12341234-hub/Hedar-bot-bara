@@ -3,7 +3,8 @@ const path = require("path");
 const axios = require("axios");
 const moment = require("moment-timezone");
 
-const VIDEO_URL = "https://i.imgur.com/RErAyRj.mp4"; // MP4
+const VIDEO_URL = "https://files.catbox.moe/ua6c56.mp4",
+  "https://files.catbox.moe/ibrlfo.mp4"; // MP4
 
 // Helper to get cached VIDEO stream to avoid 429 Rate Limits
 async function getVideoStream() {
@@ -122,10 +123,10 @@ module.exports = {
 │ 💬 Group : 『 ${groupPrefix} 』
 │ ⏰ Time : ${time}
 │ 📅 Date : ${date}
-│ 👑 Owner : A     K      A      S       H      ✿
+│ 👑 Owner : N     A      D      I       M      ✿
 │ ⚡ Status : ONLINE
 │ 
-╰━━━〔 ✨ Powered by AKASH AHMED 〕━━━╯`
+╰━━━〔 ✨ Powered by Nadim (nadu) 〕━━━╯`
     };
     
     if (videoStream) {
