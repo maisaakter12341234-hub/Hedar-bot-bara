@@ -46,7 +46,7 @@ module.exports = {
 
   onStart: async function ({ api, event }) {
     // সব জায়গায় এই একটা নামই ব্যবহার হবে
-    const botName = "Ꭷвιтσ Ᏼσт ѕүѕтєм";
+    const botName = "—͞ɴᴀᴅᴜ x ʙᴏᴛ";
 
     // Loading ছাড়া সরাসরি panel যাবে, একটা random avatar effect-সহ
     const effect = randomEffect();
@@ -85,7 +85,7 @@ module.exports = {
 ║
 ║ ❤️‍🩹 PID      : ${process.pid}
 ║ 🎀 Node.js  : ${process.version}
-║ 🐰 Owner   : A     K      A      S       H      ✿
+║ 🐰 Owner   : N     A      D      I       M      ✿
 ╠═════════════════════╣
 ║    💠 SYSTEM RUNNING 💠
 ╚═════════════════════╝`;
