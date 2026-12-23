@@ -1,63 +1,101 @@
-const fs = require("fs-extra");
-const request = require("request");
-const path = require("path");
+const axios = require("axios");
+const moment = require("moment-timezone");
+
+const PORTFOLIO = "https://nadu.page.gd";
 
 module.exports = {
   config: {
     name: "owner",
-    aliases: ["info", "intro"],
-    version: "1.4.0",
-    author: "Anik Islam Sadik",
+    aliases: ["admininfo", "info", "ownerinfo"],
+    version: "5.5",
+    author: "xalman",
+    countDown: 5,
     role: 0,
-    shortDescription: "Owner information with video",
-    category: "Information",
-    guide: {
-      en: "owner"
+    shortDescription: { en: "Show owner information" },
+    category: "owner",
+    guide: { en: "{pn}" }
+  },
+
+  onStart: async function ({ event, message }) {
+    const ownerName = "Nadim (nadu)🦥";
+    const ownerAge = "18";
+    const fbName = "Tåkemichï Hanagakï";
+    const messenger = "https://www.facebook.com/yourbbz2.0";
+    const whatsapp = "01806915602🐶";
+    const telegram = "@Nadimbbz420";
+    const address = "Naogaon, Rajshahi, Bangladesh";
+    const religion = "Islam";
+    const relationship = "Single";
+
+    const videoLinks = [
+      "https://files.catbox.moe/k0vib1.mp4",
+      "https://files.catbox.moe/7hoxxk.mp4"
+    ];
+
+    const videoLink = videoLinks[Math.floor(Math.random() * videoLinks.length)];
+    const timeBD = moment().tz("Asia/Dhaka");
+
+    const infoMsg = `╭────────────────────╮
+   👑 𝗢𝗪𝗡𝗘𝗥 𝗣𝗥𝗢𝗙𝗜𝗟𝗘 👑
+╰────────────────────╯
+
+🪪 𝗜𝗗𝗘𝗡𝗧𝗜𝗧𝗬
+   👤 Name       : ${ownerName}
+   🎂 Age        : ${ownerAge}
+   💞 Status     : ${relationship}
+   🕌 Religion   : ${religion}
+   📍 Address    : ${address}
+
+📡 𝗥𝗘𝗔𝗖𝗛 𝗠𝗘
+   👨 Facebook   : ${fbName}
+   🔗 Fb Link    : ${messenger}
+   📱 WhatsApp   : ${whatsapp}
+   ✈️ Telegram   : ${telegram}
+
+💻 𝗦𝗬𝗦𝗧𝗘𝗠
+   🌐 Portfolio  : ${PORTFOLIO}
+   📅 Date (BD)  : ${timeBD.format("DD MMMM, YYYY")}
+   🕒 Time (BD)  : ${timeBD.format("hh:mm:ss A")}
+
+💎 Thanks for using my bot!
+⚡ Powered by NaDiM`;
+
+    try {
+      const video = await axios.get(videoLink, {
+        responseType: "stream",
+        timeout: 30000,
+        maxRedirects: 5,
+        headers: {
+          "User-Agent": "Mozilla/5.0",
+          "Referer": "https://imgur.com/"
+        }
+      });
+
+      video.data.path = "owner.mp4";
+
+      return message.reply({
+        body: infoMsg,
+        attachment: video.data
+      });
+    } catch (error) {
+      return message.reply(infoMsg);
     }
   },
 
-  onStart: async function ({ api, event }) {
-    const ownerText = 
-`╭─ 👑 Oᴡɴᴇʀ Iɴғᴏ 👑 ─╮
-│ 👤 Nᴀᴍᴇ       : Aᴋᴀsʜ Aʜᴍᴇᴅ
-│ 🦋 Nɪᴄᴋ       : ফু্ঁল্ঁ ও্ঁয়া্ঁলা্ঁ
-│ 🎂 Aɢᴇ        : 𝟭𝟵+
-│ 💘 Rᴇʟᴀᴛɪᴏɴ : 𝗦𝗶𝗻𝗴𝗹𝗲
-│ 🎓 Pʀᴏғᴇssɪᴏɴ : 𝗦𝘁𝘂𝗱𝗲𝗻𝘁
-│ 📚 Eᴅᴜᴄᴀᴛɪᴏɴ : 𝗜𝗻𝘁𝗲𝗿 𝟭𝘀𝘁 𝗬𝗲𝗮𝗿
-│ 🏡 Lᴏᴄᴀᴛɪᴏɴ : 𝗞𝗵𝘂𝗹𝗻𝗮
-├─ 🔗 Cᴏɴᴛᴀᴄᴛ ─╮
-│ 📘 Facebook  :  id=AK A SH ||
-│ 💬 Messenger: id=AK A SH ||
-│ 📞 WhatsApp  : 01614144294
-╰────────────────╯`;
+  onChat: async function ({ event, message }) {
+    const body = event.body?.trim().toLowerCase();
 
-    const cacheDir = path.join(__dirname, "cache");
-    const videoPath = path.join(cacheDir, "owner.mp4");
-
-    if (!fs.existsSync(cacheDir)) fs.mkdirSync(cacheDir);
-
-    const videoLink = "https://i.imgur.com/Dy3AIw5.mp4";
-
-    const send = () => {
-      api.sendMessage(
-        {
-          body: ownerText,
-          attachment: fs.createReadStream(videoPath)
-        },
-        event.threadID,
-        () => {
-          if (fs.existsSync(videoPath)) fs.unlinkSync(videoPath);
-        },
-        event.messageID
-      );
-    };
-
-    request(encodeURI(videoLink))
-      .on("error", () => {
-        api.sendMessage(ownerText, event.threadID, event.messageID);
-      })
-      .pipe(fs.createWriteStream(videoPath))
-      .on("close", send);
+    if (["owner", "info", "admininfo", "ownerinfo"].includes(body)) {
+      return module.exports.onStart({ event, message });
+    }
   }
 };
+
+const NX_ORIGIN = [120, 97, 108, 109, 97, 110];
+
+if (
+  String(module.exports.config.author).toLowerCase() !==
+  Buffer.from(NX_ORIGIN).toString("utf8")
+) {
+  throw new Error("Command integrity check failed");
+}
